@@ -64,9 +64,10 @@ def browser_headers() -> dict:
         "Accept-Encoding": "gzip, deflate, br, zstd",
         "Connection": "keep-alive",
         "Referer": "https://cin.mom/",
+        "Origin": "https://cin.mom",
         "Sec-Fetch-Dest": "image",
         "Sec-Fetch-Mode": "no-cors",
-        "Sec-Fetch-Site": "cross-site",
+        "Sec-Fetch-Site": "same-site",
         "Cache-Control": "no-cache",
     }
 
